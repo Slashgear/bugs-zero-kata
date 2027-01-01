@@ -1,8 +1,8 @@
 <h1 align="center">Welcome to bugs-zero-kata 👋</h1>
 <p>
   <img alt="Version" src="https://img.shields.io/badge/version-1.0.0-blue.svg?cacheSeconds=2592000" />
-  <a href="#" target="_blank">
-    <img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-yellow.svg" />
+  <a href="LICENSE" target="_blank">
+    <img alt="License: GPL-3.0" src="https://img.shields.io/badge/License-GPL--3.0-blue.svg" />
   </a>
   <a href="https://twitter.com/Slashgear_" target="_blank">
     <img alt="Twitter: Slashgear_" src="https://img.shields.io/twitter/follow/Slashgear_.svg?style=social" />
@@ -56,6 +56,10 @@ With all teams, discuss about all the refactors and vote for one.
 
 * Twitter: [@Slashgear_](https://twitter.com/Slashgear_)
 * Github: [@Slashgear](https://github.com/Slashgear)
+
+## License
+
+The game code is adapted from the JavaScript version of [jbrains/trivia](https://github.com/jbrains/trivia), the Legacy Code Retreat codebase. Like the original, this project is licensed under [GPL-3.0](LICENSE).
 
 ## Show your support
 
